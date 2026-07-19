@@ -30,7 +30,7 @@ macOS 13 (Ventura) or later. Apple Silicon / Intel.
 - **Change shortcuts**: menu → *Shortcut Settings* → click a field, then press the key combo (must include ⌘ / ⌥ / ⌃).
 - **Per-display colors**: menu → *Per-display cursor color*.
 
-> Note: the in-app menu is currently in Japanese. English labels here map to the Japanese ones: *Shortcut Settings* = 「ショートカット設定…」, *Per-display cursor color* = 「ディスプレイ別カーソル色」.
+> The app UI automatically follows your Mac's system language (English or Japanese).
 
 ## Uninstall
 Quit CursorCompass and delete it from `/Applications`. The cursor color is restored to default on quit.
